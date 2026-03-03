@@ -1,0 +1,67 @@
+@use "fonts";
+@use "vars" as v;
+@use "extends";
+@use "mixins" as m;
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-size: v.$main-font-size;
+  min-height: 100vh;
+  font-family: v.$main-font-family;
+}
+
+.main {
+  padding: 120px 0;
+}
+
+.container {
+  max-width: v.$container-width;
+  margin: 0 auto;
+}
+
+.heading {
+  text-align: center;
+  text-transform: uppercase;
+
+  &__subtitle {
+    font-family: "Raleway Medium";
+    font-size: 18px;
+    line-height: 1.33;
+    color: #898f8f;
+    margin-bottom: 15px;
+  }
+
+  &__title {
+    font-family: "Roboto";
+    font-size: 60px;
+    line-height: 1.1;
+    color: v.$main-decoration-color;
+    margin-bottom: 40px;
+  }
+
+  &__decor {
+    margin: 0 auto;
+    width: 450px;
+    height: 1px;    
+    border: 1px solid v.$main-decoration-color;
+    @include m.flex(center, center);
+
+    &__inner {
+      width: 30px;
+      height: 30px;      
+      background: white;
+      z-index: 3;
+      @include m.flex(center, center);
+
+      & img {
+        object-fit: cover;        
+      }
+    }
+  }
+}
