@@ -82,4 +82,47 @@ body {
 }
 .heading__decor__inner img {
   object-fit: cover;
+}
+
+.content {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.side-photo {
+  border-right: 1px solid #FFCC00;
+}
+
+.square {
+  margin: 65px 85px 65px 70px;
+  width: 430px;
+  height: 430px;
+  position: relative;
+  border: 1px solid #FFCC00;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.square::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  transform: rotate(45deg);
+  z-index: 0;
+}
+.square__inner {
+  width: 400px;
+  height: 400px;
+  z-index: 3;
+}
+.square__inner img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
 }/*# sourceMappingURL=main.css.map */
