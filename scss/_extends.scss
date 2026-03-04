@@ -1,0 +1,22 @@
+@use "fonts";
+@use "vars" as v;
+
+%border {
+  border-width: 1px;
+  border-style: solid;
+  border-color: v.$main-decoration-color;
+}
+
+%list {
+  padding: 0;
+  list-style: none;
+}
+
+%btn {
+  @extend %border;
+  padding: 5px 10px;
+  color: #666666;
+  background: #fff;
+  cursor: pointer;
+  font-family: "Open Sans";
+}
