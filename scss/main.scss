@@ -28,83 +28,90 @@ body {
 .heading {
   text-align: center;
   text-transform: uppercase;
+}
 
-  &__subtitle {
-    font-family: "Raleway Medium";
-    font-size: 18px;
-    line-height: 1.33;
-    color: #898f8f;
-    margin-bottom: 15px;
-  }
+.subtitle {
+  font-family: "Raleway Medium";
+  font-size: 18px;
+  line-height: 1.33;
+  color: #898f8f;
+  margin-bottom: 15px;
+}
 
-  &__title {
-    font-family: "Roboto";
-    font-size: 60px;
-    line-height: 1.1;
-    color: v.$main-decoration-color;
-    margin-bottom: 40px;
-  }
+.title {
+  font-family: "Roboto";
+  font-size: 60px;
+  line-height: 1.1;
+  color: v.$main-decoration-color;
+  margin-bottom: 40px;
+}
 
-  &__decor {
-    margin: 0 auto;
-    width: 450px;
-    height: 1px;    
-    border: 1px solid v.$main-decoration-color;
-    @include m.flex(center, center);
+.devider {
+  &__inner {
+    position: relative;
 
-    &__inner {
-      width: 30px;
-      height: 30px;      
-      background: white;
-      z-index: 3;
-      @include m.flex(center, center);
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      width: 210px;
+      height: 1px;
+      background: v.$main-decoration-color;
+    }
 
-      & img {
-        object-fit: cover;        
-      }
+    &::before {
+      right: 355px;
+    }
+
+    &::after {
+      left: 355px;
+    }
+
+    &__icon {
+      position: relative;      
     }
   }
 }
 
-.content{
+.content {
   margin-top: 40px;
   @include m.flex(center, center);
 }
 
 .side-photo {
-  border-right: 1px solid v.$main-decoration-color; ;
+  border-right: 1px solid v.$main-decoration-color;
 }
 
-
 .square {
-    margin: 65px 85px 65px 70px;
-    width: 430px;
-    height: 430px;
-    position: relative;
-    border: 1px solid v.$main-decoration-color;    
-    @include m.flex(center, center);
+  margin: 65px 85px 65px 70px;
+  width: 430px;
+  height: 430px;
+  position: relative;
+  border: 1px solid v.$main-decoration-color;
+  @include m.flex(center, center);
 
-    &::after {
-        content: '';
-        position: absolute;
-        top: 0;
-        left: 0;
-        width: 100%;
-        height: 100%;
-        background: #fff;
-        transform: rotate(45deg);
-        z-index: 0;
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 99%;
+    height: 99%;
+    background: #fff;
+    transform: rotate(45deg);
+    z-index: 0;
+  }
+
+  &__inner {
+    width: 400px;
+    height: 400px;
+    z-index: 3;
+
+    &__photo {
+      object-fit: cover;
+      width: 100%;
+      height: 100%;
     }
-
-    &__inner {
-        width: 400px;
-        height: 400px;
-        z-index: 3;
-
-        & img {
-            object-fit: cover;
-            width: 100%;
-            height: 100%;
-        }
-    }
+  }
 }
