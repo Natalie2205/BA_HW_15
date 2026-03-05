@@ -47,30 +47,28 @@ body {
 }
 
 .devider {
-  &__inner {
+  position: relative;
+
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 210px;
+    height: 1px;
+    background: v.$main-decoration-color;
+  }
+
+  &::before {
+    right: 355px;
+  }
+
+  &::after {
+    left: 355px;
+  }
+
+  &__icon {
     position: relative;
-
-    &::before,
-    &::after {
-      content: "";
-      position: absolute;
-      top: 50%;
-      width: 210px;
-      height: 1px;
-      background: v.$main-decoration-color;
-    }
-
-    &::before {
-      right: 355px;
-    }
-
-    &::after {
-      left: 355px;
-    }
-
-    &__icon {
-      position: relative;
-    }
   }
 }
 

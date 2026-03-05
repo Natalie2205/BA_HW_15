@@ -84,10 +84,10 @@ body {
   margin-bottom: 40px;
 }
 
-.devider__inner {
+.devider {
   position: relative;
 }
-.devider__inner::before, .devider__inner::after {
+.devider::before, .devider::after {
   content: "";
   position: absolute;
   top: 50%;
@@ -95,13 +95,13 @@ body {
   height: 1px;
   background: #FFCC00;
 }
-.devider__inner::before {
+.devider::before {
   right: 355px;
 }
-.devider__inner::after {
+.devider::after {
   left: 355px;
 }
-.devider__inner__icon {
+.devider__icon {
   position: relative;
 }
 
